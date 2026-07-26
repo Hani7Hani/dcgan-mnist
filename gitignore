@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# TensorFlow / dataset cache
+*.h5
+logs/
+
+# Environment
+venv/
+.env
+
+# OS
+.DS_Store
